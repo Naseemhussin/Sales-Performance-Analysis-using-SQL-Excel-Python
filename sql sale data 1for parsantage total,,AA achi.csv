@@ -1,0 +1,19 @@
+product_name,sale_month,target,achievement,status
+Panadol,January,1000,800,"Not Achieved"
+Panadol,February,1200,1100,"Not Achieved"
+Brufen,January,900,700,"Not Achieved"
+Brufen,February,1000,950,"Not Achieved"
+"Aqua-Vit Sachets
+",January,300,77,"Not Achieved"
+"Aqua-Vit Sachets
+",february,200,177,"Not Achieved"
+"Cofex Syrup",january,15000,2698,"Not Achieved"
+"Cofex Syrup",febuary,20000,7124,"Not Achieved"
+"Dermopaque Cream
+",January,100,39,"Not Achieved"
+"Dermopaque Cream
+",febuary,100,23,"Not Achieved"
+"Encid
+",janruary,18000,3068,"Not Achieved"
+"Encid 
+",february,18000,3730,"Not Achieved"
